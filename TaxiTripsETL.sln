@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34902.65
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TaxiTripsETL", "TaxiTripsETL\TaxiTripsETL.csproj", "{48BFC830-C39F-47CF-B493-9E532AFE7E88}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestTaxiTripsETL", "TestTaxiTripsETL\TestTaxiTripsETL.csproj", "{493BE49A-2D3D-4C9D-9A3E-EEB3045813ED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{48BFC830-C39F-47CF-B493-9E532AFE7E88}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{48BFC830-C39F-47CF-B493-9E532AFE7E88}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{48BFC830-C39F-47CF-B493-9E532AFE7E88}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{48BFC830-C39F-47CF-B493-9E532AFE7E88}.Release|Any CPU.Build.0 = Release|Any CPU
+		{493BE49A-2D3D-4C9D-9A3E-EEB3045813ED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{493BE49A-2D3D-4C9D-9A3E-EEB3045813ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{493BE49A-2D3D-4C9D-9A3E-EEB3045813ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{493BE49A-2D3D-4C9D-9A3E-EEB3045813ED}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C482BEF7-FFA0-42F8-9ECE-CECC23436404}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,2 @@
+﻿CREATE DATABASE TaxiTripsDb1;
+GO
